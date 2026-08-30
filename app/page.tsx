@@ -217,6 +217,20 @@ function FacebookMark() {
     </svg>
   );
 }
+function TikTokMark() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M14.2 3v11.2a4.6 4.6 0 1 1-4-4.55v3.1a1.65 1.65 0 1 0 1.1 1.55V3h2.9Zm0 0c.25 2.35 1.6 3.75 3.8 4.05v3.05a7.5 7.5 0 0 1-3.8-1.25"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
     <div className="section-title">
@@ -686,6 +700,14 @@ export default function Home() {
               aria-label="Facebook"
             >
               <FacebookMark />
+            </a>
+            <a
+              href="https://www.tiktok.com/@bloom_hair_place"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="TikTok"
+            >
+              <TikTokMark />
             </a>
             <a
               href={whatsapp}
